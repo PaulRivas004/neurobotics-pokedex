@@ -28,9 +28,9 @@ Aplicación web desarrollada en **React 19 + Vite + TypeScript** que consume **P
 Crea una base de datos llamada `pokedex` y ejecuta los scripts en orden:
 
 ```bash
-psql -U postgres -c "CREATE DATABASE pokedex_db;"
-psql -U postgres -d pokedex_db -f database/schema.sql
-psql -U postgres -d pokedex_db -f database/seed.sql
+psql -U postgres -c "CREATE DATABASE pokedex;"
+psql -U postgres -d pokedex -f database/schema.sql
+psql -U postgres -d pokedex -f database/seed.sql
 ```
 
 ## 2. Ejecución del backend (Express)
