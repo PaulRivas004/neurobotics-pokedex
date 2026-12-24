@@ -3,7 +3,7 @@
 Aplicación web desarrollada en **React 19 + Vite + TypeScript** que consume **PokéAPI v2**, acompañada de un backend **Node.js + Express** y base de datos **PostgreSQL** para persistir el historial de búsquedas por usuario y de forma global.
 
 ## Enlace publicado
-- Front-End (GitHub Pages): `https://TU_USUARIO.github.io/neurobotics-pokedex/`
+- Front-End (GitHub Pages): `https://PaulRivas004/neurobotics-pokedex/`
 
 ## Arquitectura del repositorio
 - `database/`: scripts SQL (`schema.sql` y `seed.sql`) para PostgreSQL.
