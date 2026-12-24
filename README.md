@@ -96,3 +96,17 @@ Abrir `http://localhost:5173`.
 
 ## Evidencias
 
+### Inicio (Explorador Pokédex)
+![Inicio](docs/screenshots/Index.png)
+
+### Búsqueda y filtro por tipo
+![Filtro](docs/screenshots/Filtro.png)
+
+### Detalle de Pokémon (imagen, estadísticas y habilidades)
+![Datos de Pokémon](docs/screenshots/Datos_pokemon.png)
+
+### Habilidades
+![Habilidades](docs/screenshots/Habilidades.png)
+
+### Historial global y filtrado por usuario
+![Historial](docs/screenshots/Historial.png)
